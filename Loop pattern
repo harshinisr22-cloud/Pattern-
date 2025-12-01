@@ -1,0 +1,28 @@
+# Pattern 1: Increasing Stars
+for i in range(1, 6):
+    print("*" * i)
+
+print()  # space
+
+# Pattern 2: Decreasing Stars
+for i in range(5, 0, -1):
+    print("*" * i)
+
+print()
+
+# Pattern 3: Star Triangle with spaces
+for i in range(1, 5):
+    print("* " * i)
+
+print()
+
+# Pattern 4: Right-shifted Pattern
+for i in range(5, 0, -1):
+    print(" " * (5 - i) + "*" * i)
+
+print()
+
+# Pattern 5: Pyramid Pattern
+rows = 5
+for i in range(rows):
+    print(" " * (rows - i - 1) + "*" * (2 * i + 1))
